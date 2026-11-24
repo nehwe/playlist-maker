@@ -76,6 +76,12 @@
         <item name="android:src">@drawable/ic_arrow_back</item>
     </style>
 
+    <style name="ImageButtonForwardStyle">
+        <item name="android:layout_width">@dimen/image_size</item>
+        <item name="android:layout_height">@dimen/image_size</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+    </style>
+
     <style name="Switch" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <!-- active thumb & track color -->
         <item name="colorControlActivated">?attr/colorSwitchThumb</item>

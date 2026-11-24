@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://android.com"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
-    android:layout_height="61dp"
+    android:layout_height="@dimen/track_row_height"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:gravity="center_vertical"
     android:orientation="horizontal"
-    android:paddingStart="13dp"
-    android:paddingEnd="12dp">
+    android:paddingStart="@dimen/track_row_padding_start"
+    android:paddingEnd="@dimen/track_row_padding_end">
 
     <!-- Обложка трека -->
     <ImageView
         android:id="@+id/artwork"
         style="@style/ImageViewTrackStyle"
-        android:layout_width="45dp"
-        android:layout_height="45dp"
+        android:layout_width="@dimen/artwork"
+        android:layout_height="@dimen/artwork"
         android:scaleType="centerCrop"
         tools:src="@drawable/ic_placeholder" />
 
@@ -22,8 +22,8 @@
     <LinearLayout
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginStart="8dp"
-        android:layout_marginEnd="8dp"
+        android:layout_marginStart="@dimen/track_row_text_margin"
+        android:layout_marginEnd="@dimen/track_row_text_margin"
         android:layout_weight="1"
         android:orientation="vertical">
 
@@ -43,7 +43,7 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="1dp"
+            android:layout_marginTop="@dimen/track_row_text_top_margin"
             android:gravity="center_vertical"
             android:orientation="horizontal">
 
@@ -51,15 +51,16 @@
                 android:id="@+id/artistName"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:maxWidth="@dimen/artist_max_width"
                 android:ellipsize="end"
                 android:maxLines="1"
                 style="@style/TextViewTrackStyle"
-                tools:text="The Beatles" />
+                tools:text="The Beatlesввввввввввввввввввввввввввввввввввввввввввввввввввв" />
 
             <!-- Точка-разделитель -->
             <ImageView
-                android:layout_width="13dp"
-                android:layout_height="13dp"
+                android:layout_width="@dimen/ic_dot"
+                android:layout_height="@dimen/ic_dot"
                 android:src="@drawable/ic_dot" />
 
             <TextView
@@ -75,7 +76,7 @@
     <!-- Стрелка справа -->
     <ImageView
         android:id="@+id/arrow_forward"
-        style="@style/ImageButtonBackStyle"
+        style="@style/ImageButtonForwardStyle"
         android:src="@drawable/ic_arrow_forward" />
 
 </LinearLayout>

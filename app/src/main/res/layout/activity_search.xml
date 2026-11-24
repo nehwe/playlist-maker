@@ -20,7 +20,8 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginHorizontal="@dimen/half"
-        android:layout_marginTop="@dimen/quarter">
+        android:layout_marginTop="@dimen/quarter"
+        android:layout_marginBottom="@dimen/quarter">
 
         <EditText
             android:id="@+id/searchEditText"
@@ -59,4 +60,11 @@
             android:visibility="gone"
             app:tint="?attr/colorOnSurface" />
     </FrameLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/half"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/>
 </LinearLayout>
