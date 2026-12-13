@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/track_row_height"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/track_row_padding_start"
+    android:paddingEnd="@dimen/track_row_padding_end">
+
+    <!-- Обложка трека -->
+    <ImageView
+        android:id="@+id/artwork"
+        style="@style/ImageViewTrackStyle"
+        android:layout_width="@dimen/artwork"
+        android:layout_height="@dimen/artwork"
+        android:scaleType="centerCrop"
+        tools:src="@drawable/ic_placeholder" />
+
+    <!-- Центральный блок с текстами -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/track_row_text_margin"
+        android:layout_marginEnd="@dimen/track_row_text_margin"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- Название композиции -->
+        <TextView
+            android:id="@+id/trackName"
+            style="@style/TextViewStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textSize="@dimen/body"
+            android:textColor="?attr/colorPrimary"
+            tools:text="Yesterday (Remastered 2009)" />
+
+        <!-- Нижняя строка: Исполнитель • Время -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/track_row_text_top_margin"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/artistName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxWidth="@dimen/artist_max_width"
+                android:ellipsize="end"
+                android:maxLines="1"
+                style="@style/TextViewTrackStyle"
+                tools:text="The Beatlesввввввввввввввввввввввввввввввввввввввввввввввввввв" />
+
+            <!-- Точка-разделитель -->
+            <ImageView
+                android:layout_width="@dimen/ic_dot"
+                android:layout_height="@dimen/ic_dot"
+                android:src="@drawable/ic_dot" />
+
+            <TextView
+                android:id="@+id/trackTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                style="@style/TextViewTrackStyle"
+                tools:text="2:55" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Стрелка справа -->
+    <ImageView
+        android:id="@+id/arrow_forward"
+        style="@style/ImageButtonForwardStyle"
+        android:src="@drawable/ic_arrow_forward" />
+
+</LinearLayout>
